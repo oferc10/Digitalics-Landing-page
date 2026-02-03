@@ -1,0 +1,8 @@
+{
+  "name": "Digitalics - Premium Lead Gen",
+  "description": "A high-performance landing page for a digital marketing agency specializing in ROI-driven lead generation with AI-powered strategy features.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
